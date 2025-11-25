@@ -1,0 +1,5 @@
+files_to_send/
+received_files/
+baseline.json
+__pycache__/
+*.pyc
